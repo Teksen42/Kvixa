@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/banner.svg?v=1" width="100%" alt="Kvixa. Self-service kiosks and online ordering for grill bars, cafés and takeaways. Team project with study friends, in daily use at a takeaway in Greve." />
+  <img src="assets/banner.svg?v=2" width="100%" alt="Kvixa. Self-service kiosks and online ordering for grill bars, cafés and takeaways. Team project with study friends, in daily use at a takeaway in Greve." />
 </p>
 
 <p align="center">
-  <a href="https://kvixa.vestegnensit.dk"><img src="assets/btn-site.svg?v=1" height="44" alt="Website: kvixa.vestegnensit.dk" /></a>
+  <a href="https://kvixa.vestegnensit.dk"><img src="assets/btn-site.svg?v=2" height="44" alt="Website: kvixa.vestegnensit.dk" /></a>
 </p>
 
 > This repository shows the project. The source code is not public.
