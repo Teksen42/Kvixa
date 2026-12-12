@@ -1,14 +1,10 @@
-<div align="center">
+<p align="center">
+  <img src="assets/banner.svg?v=1" width="100%" alt="Kvixa. Self-service kiosks and online ordering for grill bars, cafés and takeaways. Team project with study friends, in daily use at a takeaway in Greve." />
+</p>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0F1B3D,100:1A73FF&text=Kvixa&fontAlign=50&fontAlignY=36&fontColor=FFFFFF&fontSize=60&desc=Self-service%20kiosks%20and%20online%20ordering%20for%20takeaways&descAlign=50&descAlignY=60&descSize=18" alt="Kvixa banner" width="100%" />
-
-  <a href="https://kvixa.vestegnensit.dk">
-    <img src="https://img.shields.io/badge/Website-kvixa.vestegnensit.dk-1A73FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
-  </a>
-  <img src="https://img.shields.io/badge/Team%20project-with%20study%20friends-0F1B3D?style=for-the-badge" alt="Team project" />
-  <img src="https://img.shields.io/badge/Status-in%20daily%20use-22A06B?style=for-the-badge" alt="In daily use" />
-
-</div>
+<p align="center">
+  <a href="https://kvixa.vestegnensit.dk"><img src="assets/btn-site.svg?v=1" height="44" alt="Website: kvixa.vestegnensit.dk" /></a>
+</p>
 
 > This repository shows the project. The source code is not public.
 
@@ -41,11 +37,11 @@ I helped launch Kvixa at Chicken N Chicken Waves in Greve, where the orders now 
 ## Stack
 
 <p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Node.js-1d2027?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-1d2027?style=flat-square&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/MongoDB-1d2027?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Kotlin-1d2027?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Flutter-1d2027?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
 </p>
 
 Node.js, Express and MongoDB run the ordering and the menu. The kiosk app is built in Kotlin and the counter and pickup screens in Flutter.
